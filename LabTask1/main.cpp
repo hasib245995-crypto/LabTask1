@@ -4,6 +4,6 @@ using namespace std;
 
 int main()
 {
-    cout << "Hello software engineering!" << endl;
+    cout << "git pull" << endl;
     return 0;
 }
